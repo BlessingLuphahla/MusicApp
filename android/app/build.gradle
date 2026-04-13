@@ -62,7 +62,6 @@ dependencies {
     // Manually linking all libraries to bypass broken autolinking
     implementation project(':react-native-fs')
     implementation project(':react-native-vector-icons')
-    implementation project(':react-native-sound')
     implementation project(':react-native-linear-gradient')
     implementation project(':react-native-safe-area-context')
     implementation project(':react-native-track-player')

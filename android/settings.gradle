@@ -19,9 +19,6 @@ project(':react-native-fs').projectDir = new File(nodeModulesPath, 'react-native
 include ':react-native-vector-icons'
 project(':react-native-vector-icons').projectDir = new File(nodeModulesPath, 'react-native-vector-icons/android')
 
-include ':react-native-sound'
-project(':react-native-sound').projectDir = new File(nodeModulesPath, 'react-native-sound/android')
-
 include ':react-native-linear-gradient'
 project(':react-native-linear-gradient').projectDir = new File(nodeModulesPath, 'react-native-linear-gradient/android')
 
