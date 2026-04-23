@@ -1,10 +1,5 @@
 apply plugin: "com.android.application"
 apply plugin: "org.jetbrains.kotlin.android"
-apply plugin: "com.facebook.react"
-
-react {
-    autolinkLibrariesWithApp()
-}
 
 def enableProguardInReleaseBuilds = false
 def jscFlavor = 'io.github.react-native-community:jsc-android:2026004.+'
@@ -56,6 +51,14 @@ android {
     }
 }
 
+repositories {
+    google()
+    mavenCentral()
+    maven {
+        url "$projectDir/../../node_modules/react-native/android"
+    }
+}
+
 dependencies {
     implementation("com.facebook.react:react-android")
     
@@ -63,8 +66,6 @@ dependencies {
     implementation project(':react-native-fs')
     implementation project(':react-native-vector-icons')
     implementation project(':react-native-linear-gradient')
-    implementation project(':react-native-safe-area-context')
-    implementation project(':react-native-track-player')
 
     if (hermesEnabled.toBoolean()) {
         implementation("com.facebook.react:hermes-android")

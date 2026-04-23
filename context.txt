@@ -98,6 +98,29 @@ assets/
 - ✅ Hidden/system files appearing in music library
 - ✅ No background playback capability
 - ✅ Poor navigation and user experience
+
+## Background Playback & Notification Controls - April 14, 2026
+
+### Changes Made
+- **Added react-native-music-control** package for notification bar controls
+- **Enabled background audio playback** by configuring native permissions and background modes
+- **Integrated notification controls** - Users can now pause, play, skip, previous, and seek from the notification bar
+- **Updated AndroidManifest.xml** - Added WAKE_LOCK permission for background audio
+- **Updated Info.plist** - Added UIBackgroundModes with audio for iOS background playback
+- **Modified App.tsx** - Added MusicControl setup, event listeners, and state updates for notification integration
+- **Maintained react-native-sound** as requested, avoiding migration to track-player due to version conflicts
+
+### New Features Added
+1. **Background Playback** - Music continues playing when app is minimized or screen is off
+2. **Notification Controls** - Full media controls (play/pause/skip/previous/seek) in the notification bar
+3. **Real-time Notification Updates** - Progress and playback state sync with notification
+
+### Dependencies Added
+- react-native-music-control: ^1.4.1
+
+### Native Configuration Changes
+- **Android**: Added android.permission.WAKE_LOCK to AndroidManifest.xml
+- **iOS**: Added UIBackgroundModes -> audio to Info.plist
 - ✅ Limited UI animations and feedback
 
 ## Future Considerations

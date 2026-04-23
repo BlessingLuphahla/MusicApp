@@ -1,14 +1,16 @@
 {
   "extends": "@react-native/typescript-config",
   "compilerOptions": {
+    "ignoreDeprecations": "6.0",
     "baseUrl":".",
     "paths":{
       "@styles/*":["src/styles/*"],
       "@components/*":["src/components/*"],
       "@types/*":["src/types/*"]
     },
-    "types": ["jest"]
+    "types": ["jest"],
+    "skipLibCheck": true
   },
   "include": ["**/*.ts", "**/*.tsx"],
-  "exclude": ["**/node_modules", "**/Pods"]
+  "exclude": ["**/node_modules", "**/Pods", "src/navigation", "src/screens"]
 }

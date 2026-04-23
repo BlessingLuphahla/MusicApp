@@ -2,7 +2,8 @@ pluginManagement { includeBuild("../node_modules/@react-native/gradle-plugin") }
 plugins { id("com.facebook.react.settings") }
 
 extensions.configure(com.facebook.react.ReactSettingsExtension){ ex -> 
-    ex.autolinkLibrariesFromCommand() 
+    // Disable autolinking to avoid needing Facebook React plugin
+    // Libraries will be manually linked below
 }
 
 rootProject.name = 'MusicApp'
@@ -21,6 +22,3 @@ project(':react-native-vector-icons').projectDir = new File(nodeModulesPath, 're
 
 include ':react-native-linear-gradient'
 project(':react-native-linear-gradient').projectDir = new File(nodeModulesPath, 'react-native-linear-gradient/android')
-
-include ':react-native-track-player'
-project(':react-native-track-player').projectDir = new File(nodeModulesPath, 'react-native-track-player/android')
